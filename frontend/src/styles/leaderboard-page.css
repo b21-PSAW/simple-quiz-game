@@ -1,0 +1,161 @@
+.leaderboard-page {
+  /*background: #f3c655;*/
+}
+
+.leaderboard-shell {
+  width: min(1240px, 94%);
+  margin: 0 auto;
+  padding: 72px 0 36px;
+}
+
+.leaderboard-header {
+  text-align: center;
+}
+
+.leaderboard-header h1 {
+  margin: 0;
+  font-size: 64px;
+  line-height: 1.05;
+}
+
+.leaderboard-header p {
+  margin: 10px 0 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.leaderboard-wrap {
+  margin-top: 30px;
+  background: #e8d59f;
+  border: 1px solid #cab97d;
+  min-height: 420px;
+}
+
+.leaderboard-state {
+  margin: 0;
+  padding: 20px 24px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.leaderboard-state-error {
+  color: #8c1e1e;
+}
+
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.leaderboard-table thead th {
+  background: #e5dfd2;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  padding: 18px 24px;
+  border-bottom: 1px solid #cdbf93;
+}
+
+.leaderboard-table thead th:nth-child(1),
+.leaderboard-table tbody td:nth-child(1) {
+  width: 24%;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.leaderboard-table thead th:nth-child(2),
+.leaderboard-table tbody td:nth-child(2) {
+  width: 46%;
+}
+
+.leaderboard-table thead th:nth-child(3),
+.leaderboard-table tbody td:nth-child(3) {
+  width: 30%;
+}
+
+.leaderboard-table tbody td {
+  padding: 14px 24px;
+  font-size: 20px;
+  font-weight: 600;
+  border-bottom: 1px solid #d2c290;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.leaderboard-player {
+  display: grid;
+  grid-template-columns: 54px 1fr;
+  align-items: center;
+  gap: 12px;
+  width: 260px;
+  margin: 0 auto;
+  text-align: left;
+  justify-content: center;
+}
+
+.leaderboard-avatar {
+  width: 54px;
+  height: 54px;
+  background: #f2c055;
+  border: 1px solid #d8b361;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.leaderboard-player strong {
+  display: block;
+  line-height: 1.1;
+}
+
+.leaderboard-rank {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: #efefef;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  line-height: 1;
+  font-weight: 700;
+  margin: 0 auto;
+}
+
+.leaderboard-rank-top {
+  background: #f2c055;
+}
+
+.leaderboard-table tbody td span {
+  color: #575757;
+}
+
+
+
+/* for dark mode */
+
+html[data-theme='dark'] .leaderboard-page {
+  --leaderboard-header-bg: #b5a166;
+  --leaderboard-row-bg: #666a64;
+
+}
+
+html[data-theme='dark'] .leaderboard-wrap {
+  background: var(--leaderboard-header-bg);
+  border-color: var(--theme-border);
+}
+
+html[data-theme='dark'] .leaderboard-table thead th {
+  background: var(--leaderboard-header-bg);
+  color: var(--theme-default-text);
+}
+
+html[data-theme='dark'] .leaderboard-table tbody tr {
+  background: var(--leaderboard-row-bg);
+}
+
+html[data-theme='dark'] .leaderboard-score-total {
+  color: var(--theme-text);
+}

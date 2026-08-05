@@ -1,0 +1,145 @@
+.history-page {
+  /*background: #f3c655;*/
+}
+
+.history-shell {
+  width: min(1240px, 94%);
+  margin: 0 auto;
+  padding: 72px 0 36px;
+}
+
+.history-header h1 {
+  margin: 0;
+  font-size: 48px;
+  line-height: 1.05;
+  font-weight: 700;
+  color: #111111;
+}
+
+.history-header p {
+  margin: 10px 0 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.history-table-wrap {
+  margin-top: 26px;
+  background: #e8d59f;
+  border: 1px solid #cab97d;
+  min-height: 420px;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.history-table thead th {
+  background: #e5dfd2;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: left;
+  padding: 18px 24px;
+  border-bottom: 1px solid #cdbf93;
+}
+
+.history-table tbody td {
+  padding: 18px 24px;
+  font-size: 20px;
+  font-weight: 600;
+  border-bottom: 1px solid #d2c290;
+}
+
+.history-table tbody td span {
+  color: #545454;
+}
+
+.history-view-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 110px;
+  height: 46px;
+  background: #f2c055;
+  border: 1px solid #d8b361;
+  color: #111;
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.18s ease;
+}
+
+.history-view-btn:hover {
+  color: #4a4a4a;
+  text-decoration: none;
+}
+
+.history-state {
+  margin: 0;
+  padding: 20px 24px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.history-state-error {
+  color: #8c1e1e;
+}
+
+.history-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px 12px 18px;
+}
+
+.history-pagination button {
+  min-width: 72px;
+  height: 38px;
+  border: 1px solid #cdb67d;
+  background: #efe0b1;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.history-pagination button.active {
+  background: #f2c055;
+}
+
+.history-pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* for dark mode*/
+
+html[data-theme='dark'] .history-page {
+  --history-row-bg: #666a64;
+  --history-btn-bg: #8d8b83;
+}
+
+html[data-theme='dark'] .history-table-wrap {
+  background: var(--theme-panel);
+  border-color: var(--theme-border);
+}
+
+html[data-theme='dark'] .history-table thead th {
+  background: #b5a166;
+}
+
+html[data-theme='dark'] .history-table tbody tr {
+  background: var(--history-row-bg);
+}
+
+html[data-theme='dark'] .history-view-btn,
+html[data-theme='dark'] .history-pagination button,
+html[data-theme='dark'] .history-pagination button.active {
+  background: var(--history-btn-bg);
+  border-color: var(--theme-border);
+}
+
+html[data-theme='dark'] .history-header h1,
+html[data-theme='dark'] .history-view-btn,
+html[data-theme='dark'] .history-table tbody td span {
+  color: var(--theme-text);
+}

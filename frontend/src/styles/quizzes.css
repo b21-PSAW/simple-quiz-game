@@ -1,0 +1,142 @@
+.quiz-page {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.quiz-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.quiz-card-progress {
+    margin: 0;
+    font-weight: 600;
+}
+
+.quiz-card-question {
+    margin: 0;
+    font-size: 32px;
+    line-height: 1.3;
+}
+
+.quiz-card-options {
+    display: grid;
+    gap: 14px;
+    max-width: 760px;
+}
+
+.quiz-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 18px 20px;
+    border: 2px solid transparent;
+    background: #f5e7b9;
+    text-align: left;
+    cursor: pointer;
+}
+
+.quiz-option-selected {
+    border-color: #111827;
+    background: #f8edc8;
+}
+
+.quiz-option-label {
+    font-weight: 700;
+}
+
+.quiz-option-text {
+    font-weight: 600;
+}
+
+.quiz-card-actions {
+    margin-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    max-width: 760px;
+}
+
+.quiz-action {
+    min-width: 150px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 0;
+    background: #f5e7b9;
+    color: #111827;
+    font-weight: 700;
+    cursor: pointer;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    text-align: center;
+}
+
+.quiz-action-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* check */
+.quiz-option {
+    outline: none;
+    box-shadow: none;
+}
+
+.quiz-option:focus,
+.quiz-option:focus-visible,
+.quiz-option:active {
+    outline: none;
+    box-shadow: none;
+}
+
+.quiz-option-selected {
+    border-color: transparent;
+}
+
+.quiz-option-indicator {
+    margin-left: auto;
+    position: relative;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #ffffff;
+    flex-shrink: 0;
+}
+
+.quiz-option-indicator::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: transparent;
+    transform: translate(-50%, -50%);
+}
+
+.quiz-option-selected .quiz-option-indicator::after {
+    background: #111827;
+}
+
+
+
+/* for dark mode */
+
+html[data-theme='dark'] .quiz-page {
+    --quiz-control-bg: #b5a166;
+}
+
+html[data-theme='dark'] .quiz-option,
+html[data-theme='dark'] .quiz-action {
+    background: var(--quiz-control-bg);
+    color: var(--theme-default-text);
+}
+
+
